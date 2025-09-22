@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="D:\Mon appli\FONT-AWESOME\css\all.min.css">
+  <link rel="stylesheet" href="D:\Mon appli\FONT-AWESOME\css\fontawesome.min.css">
+  <link rel="stylesheet" href="App.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <title>Note Comptabilité</title>
+</head>
+<body>
+
+<main class="app">
+<aside>
+  <div class="logo">
+    <img src="IMG/notecomptabilite_logo_2.png" alt="">
+    <b style="position: absolute;margin-top: 20PX;">
+      Comptabilité
+    </b>
+  </div>
+  <div class="list">
+    <p style="
+        background:linear-gradient(180deg, rgba(59,130,246,.18), rgba(59,130,246,.06)); border:1PX SOLID rgba(99,102,241,.35);">
+      <i class="fa-solid fa-table"></i>
+      Comptabilité
+    </p>
+    <p>
+      <i class="fa-solid fa-save"></i>
+      Recent
+    </p>
+    <p>
+      <i class="fa-solid fa-calculator"></i>
+      Calculatrice
+    </p><p>
+      <i class="fa-solid fa-users"></i>
+      Gestion des agents
+    </p><p>
+      <i class="fa-solid fa-sun"></i>
+      Theme
+    </p><p>
+      <i class="fa-solid fa-user-circle"></i>
+      Utilisateurs
+    </p>
+  </div>
+  <div class="btnaside">
+    <button>
+      <i class="fa-solid fa-refresh"></i>
+      Nouveau
+    </button>
+    <button>
+      <i class="fa-solid fa-download"></i>
+      Enregistré
+    </button>
+  </div>
+</aside>
+
+<div class="appzone">
+  <header>
+     <div class="reccherche">
+      <i class="fa-solid fa-search"></i>
+      <input type="text" placeholder="Recherche sur Comptabilité....">
+     </div>
+     <div class="plus">
+      <button>Ensavoir plus sur N.Compta</button>
+     </div>
+  </header>
+<div class="sec">
+  <div class="card">
+    <div class="cardc">
+     <p>
+      Revenu
+    </p>
+     <b id="tak1">
+         0FC
+     </b><br>
+     <div class="span">
+      Votre entreprise progress 👍
+     </div>
+     <div class="progress">
+       <div class="prg"></div>
+     </div>
+    </div>
+    <div class="cardc">
+     <p>
+      Depense
+    </p>
+     <b id="tak2">
+         0FC
+     </b><br>
+     <div class="span">
+      Trop des Depense 🧨 
+     </div>
+     <div class="progress">
+       <div class="prg"></div>
+     </div>
+    </div>
+    <div class="cardc">
+ <p>
+      Total
+    </p>
+     <b id="tak">
+        0FC
+     </b><br>
+     <div class="span">
+      Une grande somme 🤑
+     </div>
+     <div class="progress">
+       <div class="prg" id="prg"></div>
+     </div>
+    </div>
+  </div>
+  <br><br>
+  <div class="ZoneAjoute">
+    <table>
+      <thead>
+        <tr>
+        <th style="width: 100PX;">
+          Montant
+        </th>
+        <th>
+         Description 
+        </th>
+        <th>
+          Type
+        </th>
+        <th>
+          Action
+        </th>
+       </tr>
+      </thead>
+      <tbody id="zone">
+          
+      </tbody>
+    </table>
+  </div>
+</div>
+</div>
+</main>
+<div class="box" id="box">
+  <div class="inbox">
+      <b>Ajouter</b><br><br>
+      <div class="hr"></div>
+      <div class="tinput">
+        <p>Type</p>
+        <select id="type">
+  <option value="Revenu">Revenu</option>
+  <option value="Depense">Depense</option>
+</select>
+
+      </div>
+      <div class="tinput">
+        <p>Description</p>
+          <input type="text" id="description" placeholder="saisie">
+      </div>
+      <div class="tinput">
+        <p>Montant</p>
+          <input type="number" id="prix" placeholder="200fc">
+      </div>
+      <div class="btnsp"><br>
+         <button onclick="Ajoutes()">Ajouter</button>
+         <button style="background:linear-gradient(180deg, rgba(246, 59, 59, 0.18), rgba(246, 59, 59, 0.06)); border:1PX SOLID rgba(241, 99, 99, 0.35);
+    cursor: pointer;
+      padding: 10PX;
+      border-radius: 10PX;
+      color: white;" onclick="annuler()">Annuler</button>
+      </div>
+  </div>
+</div>
+
+<!-- ✅ https://accounts.google.com/lifecycle/steps/signup/name?dsh=S-753767037:1758312237701129&flowEntry=SignUp&flowName=GlifWebSignIn&TL=AMbiOOTxrvBlTTJFgRc_Xdjng86QlXrXIGq5Ppdk9yBtlVIL6jgp6KA4AWJ6etg9&continue=https://accounts.google.com/ManageAccount?nc%3D1 -->
+<button class="floating-btn" onclick="ajoute()">
+  <i class="fa-solid fa-plus"></i>
+</button>
+
+
+
+<script src="App.js"></script>
+</body>
+</html>
